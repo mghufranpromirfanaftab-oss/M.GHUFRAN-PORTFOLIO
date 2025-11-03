@@ -1,0 +1,67 @@
+/* Dark-theme-first custom styles for Ghufran's portfolio. A light theme is available via body[data-theme="light"]. */
+:root{
+  --primary: #0d6efd;
+  --muted: rgba(255,255,255,0.7);
+}
+*{box-sizing:border-box}
+body{
+  font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  line-height:1.6;
+  background: #071022; /* dark background */
+  color: #e6eef8; /* light text */
+}
+.navbar-brand{font-weight:700}
+.hero{
+  height:72vh;
+  background:linear-gradient(180deg, rgba(2,6,23,0.6), rgba(2,6,23,0.35)), url('https://via.placeholder.com/1600x900?text=Hero') center/cover no-repeat;
+  color:var(--muted);
+  display:flex;align-items:center;justify-content:center;text-align:center;padding:4rem 0;
+}
+.hero .display-5{color:#fff}
+.hero p.lead{color:rgba(255,255,255,0.9)}
+section{padding-top:3rem;padding-bottom:3rem}
+footer{position:relative}
+.card{background:#0f1724;color:inherit;border:1px solid rgba(255,255,255,0.04)}
+.card img{object-fit:cover}
+.project-card{overflow:hidden}
+.project-img-wrap{overflow:hidden}
+.project-img{transition:transform .6s ease}
+.project-card:hover .project-img{transform:scale(1.08)}
+.project-card:hover{transform:translateY(-6px);box-shadow:0 12px 30px rgba(2,6,23,0.6)}
+.project-card{transition:transform .25s ease,box-shadow .25s ease}
+.bg-light{background-color:rgba(255,255,255,0.03)!important}
+.progress{height:1.1rem;background:rgba(255,255,255,0.04)}
+.progress-bar{transition:width 1.6s ease}
+/* Theme toggle button small spacing */
+#themeToggle{min-width:44px}
+/* Small responsive tweaks */
+@media (max-width:767px){
+  .hero{height:56vh;padding:3rem 1rem}
+}
+/* Contact form alert styles (dark) */
+#formAlert{padding:.75rem;border-radius:.375rem}
+#formAlert.success{background:#0b3b1f;color:#dff6e6;border:1px solid #144d29}
+#formAlert.error{background:#3b0b0b;color:#fee6e6;border:1px solid #5c1a1a}
+
+/* LIGHT THEME OVERRIDES */
+body[data-theme="light"]{
+  background: #ffffff;
+  color: #222222;
+}
+body[data-theme="light"] .card{background:#ffffff;color:inherit;border:1px solid rgba(0,0,0,0.06)}
+body[data-theme="light"] .bg-light{background-color:#f8f9fa!important}
+body[data-theme="light"] .navbar{background:#f8f9fa}
+body[data-theme="light"] .hero{color:#222;background: linear-gradient(180deg, rgba(13,110,253,0.04), rgba(13,110,253,0.01)), url('https://via.placeholder.com/1600x900?text=Hero') center/cover no-repeat}
+body[data-theme="light"] #formAlert.success{background:#e6ffed;color:#0f5132;border:1px solid #b7ebc6}
+body[data-theme="light"] #formAlert.error{background:#ffecec;color:#842029;border:1px solid #f5c2c7}
+
+/* Section title style */
+.section-title{position:relative;display:inline-block;padding-bottom:.4rem;font-weight:700}
+.section-title:after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:linear-gradient(90deg,var(--primary),rgba(13,110,253,0.5));border-radius:4px;opacity:.9}
+
+/* CTA improvements */
+.hero .btn-primary{padding:.75rem 1.25rem;font-weight:600;box-shadow:0 6px 18px rgba(13,110,253,0.18)}
+.btn-outline-light{border-color:rgba(255,255,255,0.15)}
+
+/* navbar adjustments for light theme */
+body[data-theme="light"] .navbar{box-shadow:0 2px 8px rgba(16,24,40,0.04)}

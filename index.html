@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>M.Ghufran — Frontend Developer</title>
+        <!-- Bootstrap 5 CSS -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+        <!-- Bootstrap Icons -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+        <!-- AOS (Animate On Scroll) CSS -->
+        <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+        <!-- Google Font -->
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+        <!-- Custom CSS -->
+        <link rel="stylesheet" href="css/style.css">
+        <meta name="description" content="M.Ghufran — Frontend Developer portfolio">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="70" tabindex="0" data-theme="dark">
+
+<!-- Navbar -->
+<nav id="mainNav" class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#home">M.Ghufran</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+                <!-- Theme toggle -->
+                        <div class="d-flex align-items-center ms-3">
+                            <button id="themeToggle" class="btn btn-sm btn-outline-light ms-2" aria-label="Toggle theme" title="Toggle theme"><i class="bi bi-moon-fill"></i></button>
+                        </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero / Home -->
+<header id="home" class="hero d-flex align-items-center" data-aos="fade-up" data-aos-duration="900">
+    <div class="container text-center">
+        <h1 class="display-5">Hi, I'm <span class="text-primary">M.Ghufran</span></h1>
+        <p class="lead mb-4">Frontend Developer — I build responsive, accessible, and beautiful user interfaces.</p>
+        <a href="#projects" class="btn btn-primary btn-lg me-2">View Projects</a>
+        <a href="#contact" class="btn btn-outline-light btn-lg">Contact Me</a>
+    </div>
+</header>
+
+<main class="mt-5">
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+            <div class="col-lg-6 mb-4" data-aos="fade-right" data-aos-duration="800">
+                    <h2>About Me</h2>
+                    <p>I’m <strong>M.Ghufran</strong>, a frontend developer specialized in HTML, CSS, JavaScript, and modern frameworks. I craft responsive interfaces with an emphasis on usability and performance.</p>
+                    <ul>
+                        <li>Location: Your City</li>
+                        <li>Role: Frontend Developer</li>
+                        <li>Experience: Projects with Bootstrap, jQuery, and modern JS</li>
+                    </ul>
+                </div>
+            <div class="col-lg-6" data-aos="fade-left" data-aos-duration="800">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">Quick Facts</h5>
+                            <p class="card-text">I love turning designs into pixel-perfect, accessible websites and improving UX with animations and thoughtful interactions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="mb-4">Services</h2>
+                    <div class="row g-4">
+                <div class="col-md-4">
+                            <div class="card h-100" data-aos="zoom-in" data-aos-delay="50">
+                        <div class="card-body">
+                            <h5 class="card-title">Responsive Web</h5>
+                            <p class="card-text">Mobile-first, responsive layouts using Bootstrap and custom CSS.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                      <div class="card h-100" data-aos="zoom-in" data-aos-delay="120">
+                        <div class="card-body">
+                            <h5 class="card-title">UI Implementation</h5>
+                            <p class="card-text">Pixel-perfect conversion from Figma or Sketch to HTML/CSS/JS.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                      <div class="card h-100" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="card-body">
+                            <h5 class="card-title">Performance & Accessibility</h5>
+                            <p class="card-text">Optimizations for fast load times and accessible markup.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-5">
+        <div class="container">
+            <h2 class="mb-4">Skills</h2>
+                    <div class="row">
+                        <div class="col-md-6 mb-3" data-aos="fade-up" data-aos-delay="80">
+                    <h6>HTML</h6>
+                    <div class="progress">
+                        <div class="progress-bar" role="progressbar" data-percent="95" style="width: 0%">95%</div>
+                    </div>
+                </div>
+            <div class="col-md-6 mb-3" data-aos="fade-up" data-aos-delay="120">
+                    <h6>CSS / SCSS</h6>
+                    <div class="progress">
+                        <div class="progress-bar bg-success" role="progressbar" data-percent="90" style="width: 0%">90%</div>
+                    </div>
+                </div>
+            <div class="col-md-6 mb-3" data-aos="fade-up" data-aos-delay="160">
+                    <h6>JavaScript</h6>
+                    <div class="progress">
+                        <div class="progress-bar bg-info" role="progressbar" data-percent="85" style="width: 0%">85%</div>
+                    </div>
+                </div>
+            <div class="col-md-6 mb-3" data-aos="fade-up" data-aos-delay="200">
+                    <h6>Bootstrap / jQuery</h6>
+                    <div class="progress">
+                        <div class="progress-bar bg-warning" role="progressbar" data-percent="93" style="width: 0%">93%</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <section id="projects" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="section-title mb-4">Projects</h2>
+                        <div class="row g-4">
+                            <div class="col-md-4">
+                                <div class="card h-100 project-card" data-aos="fade-up" data-aos-delay="60">
+                            <div class="project-img-wrap">
+                                <a href="https://pc-centre.vercel.app/" target="_blank" rel="noopener noreferrer" title="Open Project One in new tab">
+                                    <img src="/{6E881063-4198-424D-A874-4095C25F9EE0}.png.jpg" class="card-img-top project-img" alt="Project 1">
+                                </a>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Project One</h5>
+                                <p class="card-text">A responsive landing page built with Bootstrap and custom animations.</p>
+                            </div>
+                            <div class="card-footer bg-transparent d-flex justify-content-between align-items-center">
+                                <a class="btn btn-sm btn-primary" href="https://pc-centre.vercel.app/" target="_blank" rel="noopener noreferrer">Visit</a>
+                                <small class="text-muted">HTML • CSS • JS</small>
+                            </div>
+                        </div>
+                    </div>
+                            <div class="col-md-4">
+                                <div class="card h-100 project-card" data-aos="fade-up" data-aos-delay="120">
+                            <div class="project-img-wrap">
+                                <img src="https://via.placeholder.com/600x300?text=Project+2" class="card-img-top project-img" alt="Project 2">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Project Two</h5>
+                                <p class="card-text">Interactive dashboard UI implemented with vanilla JS and charts.</p>
+                            </div>
+                            <div class="card-footer bg-transparent d-flex justify-content-between align-items-center">
+                                <a class="btn btn-sm btn-primary" data-bs-toggle="modal" href="#projectModal2" role="button">View</a>
+                                <small class="text-muted">JS • Charts</small>
+                            </div>
+                        </div>
+                    </div>
+                            <div class="col-md-4">
+                                <div class="card h-100 project-card" data-aos="fade-up" data-aos-delay="180">
+                            <div class="project-img-wrap">
+                                <img src="https://via.placeholder.com/600x300?text=Project+3" class="card-img-top project-img" alt="Project 3">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Project Three</h5>
+                                <p class="card-text">A component library prototype with reusable UI patterns.</p>
+                            </div>
+                            <div class="card-footer bg-transparent d-flex justify-content-between align-items-center">
+                                <a class="btn btn-sm btn-primary" data-bs-toggle="modal" href="#projectModal3" role="button">View</a>
+                                <small class="text-muted">Design Systems</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project modals -->
+        <div class="modal fade" id="projectModal1" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Project One</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <img src="https://via.placeholder.com/900x400?text=Project+1+Large" class="img-fluid mb-3" alt="Project 1 large">
+                        <p>Detailed description of Project One. What it does, technologies used, and your role.</p>
+                        <div class="mt-3">
+                            <a class="btn btn-primary" href="https://pc-centre.vercel.app/" target="_blank" rel="noopener noreferrer">Open Live Site</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade" id="projectModal2" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Project Two</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <img src="https://via.placeholder.com/900x400?text=Project+2+Large" class="img-fluid mb-3" alt="Project 2 large">
+                        <p>Detailed description of Project Two.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade" id="projectModal3" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Project Three</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <img src="https://via.placeholder.com/900x400?text=Project+3+Large" class="img-fluid mb-3" alt="Project 3 large">
+                        <p>Detailed description of Project Three.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section id="contact" class="py-5" data-aos="fade-up" data-aos-duration="800">
+        <div class="container">
+            <h2 class="mb-4">Contact</h2>
+            <div class="row">
+                        <div class="col-lg-6 mb-4" data-aos="fade-right">
+                            <form id="contactForm" novalidate>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                        <div id="formAlert" class="mt-3" style="display:none;"></div>
+                    </form>
+                </div>
+                        <div class="col-lg-6" data-aos="fade-left">
+                            <h5>Get in touch</h5>
+                    <p>Email: <a href="mailto:ghufran@example.com">ghufran@example.com</a></p>
+                    <p>LinkedIn: <a href="#">Your Profile</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+</footer>
+<footer class="py-4 bg-dark text-white text-center" data-aos="fade-up" data-aos-duration="700">
+    <div class="container">© <span id="year"></span> Ghufran — Frontend Developer</div>
+</footer>
+</footer>
+
+<!-- jQuery (for interactions requested) -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<!-- Bootstrap Bundle (includes Popper) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<!-- Custom JS -->
+<script src="js/main.js"></script>
+</body>
+</html>
